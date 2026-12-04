@@ -1,9 +1,9 @@
 {
-  "version": 185,
-  "content_hash": "2a347d2cc012da8d",
-  "jp_sha256": "b8622793ca9c1aa7acb0b5fa1a256a63387f5d2e4659ef0995474ce4f8b0f454",
-  "en_sha256": "fb0da00047ed516aee51d69d519f4af9a27bcc232f2b6b420ba7f9f3c39b58cf",
-  "updated_at": "2026-10-10T09:36:15Z",
+  "version": 186,
+  "content_hash": "36a91a549f2d3b82",
+  "jp_sha256": "45f641d84c39ede9bf0de74f5c8b9e410823287e632b2b0f6038e43cd0820aa9",
+  "en_sha256": "0a666c90e08f99156a5520709f5dd5ad770523419083b4f14bb8140769367670",
+  "updated_at": "2026-12-04T22:04:20Z",
   "en_source": "tcgdex",
   "jp_source": "tcgdex-data-asia"
 }
